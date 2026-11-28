@@ -1,16 +1,9 @@
-# ENVEX CMMS React + Vercel + Supabase - Gratis
+# ENVEX CMMS React Parte 2 - Clientes
 
-## Todo gratis
-- React + Vite: gratis, es el codigo
-- Vercel: gratis, te da tu link .vercel.app
-- Supabase: gratis, base de datos real, tiempo real
-- GitHub: gratis, para guardar tu codigo
+Parte 1: Login + Menu exacto
+Parte 2: Clientes con crear solo admin, buscar, ver equipos por cliente
+Parte 3: Equipos (siguiente)
+Parte 4: Ordenes (siguiente)
 
-## Como subirlo a Vercel en 3 minutos
-1. Ve a github.com, crea repo nuevo `envex-cmms`, sube toda esta carpeta
-2. Ve a vercel.com, Add New > Project > Importa tu repo de GitHub
-3. Vercel detecta Vite solo, dale Deploy
-4. Te da tu link .vercel.app, ya conectado a Supabase, no pegues llaves
-
-## Usuarios
-admin / envex2026, ingeniero1 / envex123, kevinserrano / envex123
+## Subir a Vercel
+Sube toda la carpeta a GitHub envex-cmms, rama main, Vercel Framework Vite, Install npm install, Build npm run build, Output dist, Root Directory ENVEX-React-Vercel-Supabase o ./ segun donde quede package.json. No agregues integracion Supabase de Vercel, ya viene en codigo.
