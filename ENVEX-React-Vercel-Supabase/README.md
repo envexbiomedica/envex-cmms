@@ -1,9 +1,5 @@
-# ENVEX CMMS React Parte 2 - Clientes
-
-Parte 1: Login + Menu exacto
-Parte 2: Clientes con crear solo admin, buscar, ver equipos por cliente
-Parte 3: Equipos (siguiente)
-Parte 4: Ordenes (siguiente)
-
-## Subir a Vercel
-Sube toda la carpeta a GitHub envex-cmms, rama main, Vercel Framework Vite, Install npm install, Build npm run build, Output dist, Root Directory ENVEX-React-Vercel-Supabase o ./ segun donde quede package.json. No agregues integracion Supabase de Vercel, ya viene en codigo.
+# ENVEX CMMS - COMPLETO HASTA AHORITA
+Parte 1 Login bonito + Parte 2 Clientes tarjetas completo, sin cargar ejemplos, con Editar, Desactivar, Ver ficha.
+Solo 1 App.jsx, sin App_1.
+Usuarios: admin/envex2026, ingeniero1/envex123, kevinserrano/envex123
+Vercel: Framework Vite, Install npm install, Build npm run build, Output dist
