@@ -1,0 +1,17 @@
+body{margin:0;font-family:Inter,system-ui,Arial} *{box-sizing:border-box}
+.login-bg{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;background:linear-gradient(180deg,#020a2a 0%,#071d5a 28%,#0a3a9a 55%,#3a6fd8 78%,#7aa8e6 100%)}
+.card{width:100%;max-width:395px;height:740px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);display:flex;flex-direction:column}
+.top{background:linear-gradient(180deg,#020a2a 0%,#071d5a 60%,#0a3a9a 100%);padding:52px 28px 0;text-align:center;flex:1;display:flex;flex-direction:column;position:relative}
+.top img{width:200px;max-width:100%;height:auto;object-fit:contain;display:block;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.saludo{color:#fff;font-weight:800;font-size:20px;margin-top:52px;letter-spacing:.2px}
+.wave{display:block;width:calc(100% + 56px);height:64px;margin:auto -28px -1px -28px;flex-shrink:0}
+.bottom{background:linear-gradient(180deg,#EEF4FF 0%,#FFFFFF 100%);padding:26px 32px 28px}
+.bottom h2{color:#0a2a6b;margin:0 0 20px;font-size:19px;letter-spacing:2.5px;font-weight:900}
+.field{display:flex;align-items:center;gap:10px;width:100%;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:0 14px;margin:0 0 14px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.field:focus-within{border-color:#2563EB;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.field .icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:22px;height:22px}
+.field input{flex:1;border:0;outline:0;background:transparent;padding:15px 0;font-size:15px;color:#0f172a;font-family:inherit}
+.field input::placeholder{color:#94a3b8}
+.btn-login{width:100%;padding:16px;border:0;border-radius:999px;background:linear-gradient(90deg,#0f4da6 0%,#5b2fd6 55%,#8b2ff7 100%);color:#fff;font-weight:900;letter-spacing:1.5px;cursor:pointer;font-size:14px;box-shadow:0 10px 22px rgba(91,47,214,.35)}
+.btn-login:active{transform:translateY(1px)}
+@media (max-height:780px){.card{height:auto;min-height:680px}.top{padding-top:36px}.saludo{margin-top:32px}}
