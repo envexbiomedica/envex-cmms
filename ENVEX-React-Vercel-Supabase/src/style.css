@@ -1,0 +1,17 @@
+body{margin:0;font-family:Inter,system-ui,Arial} *{box-sizing:border-box}
+.login-bg{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;background:linear-gradient(180deg,#020a2a,#071d5a 28%,#0a3a9a 55%,#3a6fd8 78%,#7aa8e6)}
+.card{width:100%;max-width:395px;height:740px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);display:flex;flex-direction:column}
+.top{background:linear-gradient(180deg,#020a2a,#071d5a 60%,#0a3a9a);padding:28px 20px 0;text-align:center;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;position:relative;overflow:hidden}
+.top img{width:282px;max-width:88%;height:auto;object-fit:contain;display:block;margin:0 auto}
+.saludo{color:#fff;font-weight:800;font-size:23px;margin:16px 0 0;text-align:center;line-height:1.2;position:relative;z-index:2}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:64px;display:block}
+.bottom{background:#EEF4FF;padding:24px 32px 30px;position:relative;z-index:2}
+.bottom h2{color:#0a2a6b;margin:0 0 18px;font-size:19px;letter-spacing:2px;font-weight:900}
+.field{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:0 14px;margin:0 0 14px}
+.field:focus-within{border-color:#2563EB;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.field .icon{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:24px;height:24px}
+.field input{border:0;outline:none;box-shadow:none;padding:15px 0;margin:0;width:100%;font-size:15px;background:transparent}
+.field input::placeholder{color:#94A3B8}
+.btn-login{width:100%;padding:16px;border:0;border-radius:999px;background:linear-gradient(90deg,#0F4DA6,#5B2FD6 55%,#8B2FF7);color:#fff;font-weight:900;letter-spacing:1.5px;cursor:pointer;font-size:14px}
+input{width:100%;padding:15px 16px;border-radius:14px;border:1px solid #e2e8f0;margin:0 0 14px}
+button{width:100%;padding:16px;border:0;border-radius:999px;background:linear-gradient(90deg,#0f4da6,#5b2fd6 55%,#8b2ff7);color:#fff;font-weight:900;letter-spacing:1.5px;cursor:pointer}
