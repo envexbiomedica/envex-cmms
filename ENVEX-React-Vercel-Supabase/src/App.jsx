@@ -189,7 +189,7 @@ export default function App() {
             </div>); })}
         </div>
         {usuarios.length === 0 && <p style={{ color: '#94a3b8' }}>Sin usuarios. Crea el primero.</p>}
-      </>)}
+      </>))}
       {(vista === 'ordenes' || vista === 'proveedores') && (<><h2>{vista === 'ordenes' ? 'Órdenes de Servicio' : 'Proveedores'}</h2><p>Viene en Parte 4. Por ahora Clientes y Equipos ya estan como el original.</p><button onClick={() => setVista('clientes')} style={{ width: 220, background: '#7AA8E6', border: 0, padding: 12, borderRadius: 99, color: '#fff', fontWeight: 700 }}>Volver a Clientes</button></>)}
     </div>
     {showNuevo && (<div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,.6)', display: 'flex', justifyContent: 'center', alignItems: 'flex-start', overflowY: 'auto', zIndex: 50, padding: '20px 0' }}><div style={{ width: '100%', maxWidth: 720, background: '#0b2a3a', borderRadius: 20, padding: 24, color: '#fff' }}>
